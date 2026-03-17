@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Flashcards</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+<img src="logo.png" alt="Flashcards" style="width:80px; margin-top:10px;">
+<h1>Flashcards</h1>
+
+<div id="menu">
+    <button onclick="nuevaCreacion()">Crear</button>
+    <button onclick="mostrarSeleccionCarpeta()">Estudiar</button>
+</div>
+
+<!-- CREAR -->
+<div id="crear">
+    <input id="pregunta" placeholder="Pregunta">
+    <input id="respuesta" placeholder="Respuesta">
+    <input id="carpeta" placeholder="Carpeta / Tema">
+    <button onclick="guardarEdicionOCrear()">Guardar</button>
+
+    <h3>Tus temas</h3>
+    <div id="temasCrear"></div>
+
+    <h3>Tarjetas del tema</h3>
+    <div id="tarjetasTema"></div>
+</div>
+
+<!-- SELECCIÓN DE CARPETA -->
+<div id="seleccionCarpeta" style="display:none;">
+    <h2>Elige la carpeta que quieres estudiar:</h2>
+    <div id="listaCarpetas"></div>
+</div>
+
+<!-- ESTUDIAR -->
+<div id="estudiar">
+    <div id="tarjetaGrande" onclick="girarTarjeta()">
+        <div class="front"></div>
+        <div class="back"></div>
+    </div>
+
+    <div id="controlesEstudio">
+        <button onclick="anterior()">⬅️</button>
+        <button onclick="siguiente()">➡️</button>
+        <button onclick="editarTarjeta()">✏️</button>
+        <button onclick="borrarTarjeta()">🗑️</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

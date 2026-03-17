@@ -1,0 +1,250 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #fbc7f5;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    background: #86219d;
+    color: #fbc7f5;
+    padding: 15px;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+    width: 80%;
+    max-width: 400px;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+/* CREAR TEMAS */
+#temasCrear {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.tema-pequeno {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    flex: 1 1 calc(25% - 16px);
+    min-width: 150px;
+    max-width: 300px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tema-pequeno:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+/* TARJETAS DE TEMA */
+#tarjetasTema {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    padding: 10px;
+}
+
+.tarjeta-pequena {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    flex: 1 1 calc(25% - 12px);
+    min-width: 150px;
+    max-width: 300px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+/* SELECCIÓN DE CARPETA */
+#seleccionCarpeta {
+    display: none;
+    padding: 20px;
+}
+
+#listaCarpetas button {
+    margin: 5px;
+}
+
+/* ESTUDIO */
+#estudiar {
+    display: none;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #fbc7f5;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    background: #86219d;
+    color: #fbc7f5;
+    padding: 15px;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+    width: 80%;
+    max-width: 400px;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+/* CREAR TEMAS */
+#temasCrear {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.tema-pequeno {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    flex: 1 1 calc(25% - 16px);
+    min-width: 150px;
+    max-width: 300px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tema-pequeno:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+/* TARJETAS DE TEMA */
+#tarjetasTema {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    padding: 10px;
+}
+
+.tarjeta-pequena {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    flex: 1 1 calc(25% - 12px);
+    min-width: 150px;
+    max-width: 300px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+/* SELECCIÓN DE CARPETA */
+#seleccionCarpeta {
+    display: none;
+    padding: 20px;
+}
+
+#listaCarpetas button {
+    margin: 5px;
+}
+
+/* ESTUDIO */
+#estudiar {
+    display: none;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* TARJETA GRANDE */
+#tarjetaGrande {
+    width: 80%;
+    max-width: 600px;
+    height: 60%;
+    perspective: 1000px;
+    cursor: pointer;
+    position: relative;
+}
+
+#tarjetaGrande .front,
+#tarjetaGrande .back {
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    background: white;
+    color: black;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    transition: transform 0.5s;
+}
+
+#tarjetaGrande .back {
+    transform: rotateY(180deg);
+}
+
+#tarjetaGrande.flipped .front {
+    transform: rotateY(180deg);
+}
+
+#tarjetaGrande.flipped .back {
+    transform: rotateY(0deg);
+}
+
+#controlesEstudio {
+    margin-top: 20px;
+}
